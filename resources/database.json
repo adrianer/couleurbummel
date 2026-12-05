@@ -9620,7 +9620,7 @@
         "corporation_de_ludwigshafen_kstv_eckart"
       ],
       "latitude": 49.47254,
-      "fullAddress": "Georg-Herwegh-Straße 41\nD-67061\nLudwigshafen",
+      "fullAddress": "Mundenheimer Straße 216\nD-67061\nLudwigshafen",
       "id": "address_ludwigshafen_0",
       "cityIds": [
         "city_de_ludwigshafen"
@@ -54387,7 +54387,7 @@
           ]
         }
       ],
-      "longName": "KStV Eckart im KV"
+      "longName": "KStV Eckart zu Mannheim et Ludwigshafen im KV"
     },
     "corporation_de_lübeck_b_berolina_mittweida": {
       "website": "www.berolina-mittweida.de",
