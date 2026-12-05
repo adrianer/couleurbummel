@@ -9,31 +9,24 @@ import {
   NavigationContainer,
   useNavigation,
 } from '@react-navigation/native';
-import {
-  Icon,
-  ListItem,
-  makeStyles,
-  useTheme,
-  useThemeMode,
-} from '@rneui/themed';
+import {Icon, ListItem, makeStyles, useTheme} from '@rneui/themed';
 import React, {memo, useContext, useEffect, useState} from 'react';
 import {useTranslation} from 'react-i18next';
 import {
   Linking,
   PressableStateCallbackType,
   Text,
-  useColorScheme,
   ViewStyle,
 } from 'react-native';
 import RNBootSplash from 'react-native-bootsplash';
 
 import constants, {IconKey} from '../../constants';
 import log from '../../log';
+import {useAppThemeMode} from '../../style/themeMode';
 import {navigationTheme} from '../../style/themes';
 import {TranslationKey} from '../../types/i18n';
 import {Address} from '../../types/model';
 import {DrawerScreenName, DrawerScreenParamsList} from '../../types/screens';
-import {Theme} from '../../types/state';
 import {setActiveDrawerAction} from '../contexts/actions';
 import {StateContext} from '../contexts/GlobalStateContext';
 import {ModelContext} from '../contexts/ModelContext';
@@ -58,39 +51,16 @@ const drawerOptions: DrawerNavigationOptions = {
  * The custom navigation content in the drawer menu
  */
 export const Navigation = () => {
-  const {setMode} = useThemeMode();
   const {t} = useTranslation();
   const {globalState} = useContext(StateContext);
 
-  const systemColourScheme = useColorScheme() || constants.defaultTheme;
-  const [userColourScheme, setUserColourScheme] = useState(systemColourScheme);
-
-  // Apply the correct theme
-  useEffect(() => {
-    switch (globalState.settings.theme) {
-      case Theme.Auto:
-        setUserColourScheme(systemColourScheme);
-        break;
-      case Theme.Light:
-        setUserColourScheme('light');
-        break;
-      case Theme.Dark:
-        setUserColourScheme('dark');
-        break;
-    }
-  }, [globalState, systemColourScheme]);
-
-  // If the user selected a theme, use it
-  useEffect(() => {
-    setMode(userColourScheme);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [userColourScheme]);
+  const themeMode = useAppThemeMode(globalState.settings.theme);
 
   return (
     <NavigationContainer
       onReady={() => RNBootSplash.hide({fade: true})}
       theme={
-        userColourScheme === 'dark'
+        themeMode === 'dark'
           ? navigationTheme.darkTheme
           : navigationTheme.lightTheme
       }>

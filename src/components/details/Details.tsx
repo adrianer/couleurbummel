@@ -1,6 +1,11 @@
 import {Icon, ListItem, makeStyles} from '@rneui/themed';
 import React, {memo} from 'react';
-import {Linking, PressableStateCallbackType} from 'react-native';
+import {useTranslation} from 'react-i18next';
+import {
+  Linking,
+  Pressable,
+  PressableStateCallbackType,
+} from 'react-native';
 
 import log from '../../log';
 
@@ -14,11 +19,17 @@ export const DetailRow = memo(
     iconName,
     text,
     onPress,
+    trailingIconName,
+    onTrailingPress,
   }: {
     iconName: string;
     text: string;
     onPress?: string | (() => void);
+    trailingIconName?: string;
+    onTrailingPress?: () => void;
   }) => {
+    const {t} = useTranslation();
+
     if (typeof onPress === 'string') {
       const url = onPress as string;
 
@@ -56,6 +67,16 @@ export const DetailRow = memo(
         <ListItem.Content>
           <ListItem.Title selectable>{text}</ListItem.Title>
         </ListItem.Content>
+        {trailingIconName && onTrailingPress && (
+          <Pressable
+            accessibilityRole={'button'}
+            accessibilityLabel={t('NAVIGATE')}
+            hitSlop={12}
+            onPress={onTrailingPress}
+            style={styles.trailingButton}>
+            <Icon name={trailingIconName} />
+          </Pressable>
+        )}
       </ListItem>
     );
   },
@@ -67,5 +88,9 @@ const useStyles = makeStyles(theme => ({
   },
   listItemPressed: {
     backgroundColor: theme.colors.accent,
+  },
+  trailingButton: {
+    paddingHorizontal: 8,
+    paddingVertical: 8,
   },
 }));

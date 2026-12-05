@@ -6,7 +6,10 @@ import iso3166 from 'i18n-iso-countries';
 import i18n, {LanguageDetectorModule} from 'i18next';
 import i18next from 'i18next';
 import {initReactI18next} from 'react-i18next';
-import {findBestAvailableLanguage} from 'react-native-localize';
+import {
+  addEventListener,
+  findBestAvailableLanguage,
+} from 'react-native-localize';
 
 import de from './locales/de';
 import en from './locales/en';
@@ -25,9 +28,15 @@ iso3166.registerLocale(require('i18n-iso-countries/langs/de.json'));
 
 dayjs.extend(require('dayjs/plugin/localizedFormat'));
 
+// The app language is controlled by Android's per-app language settings.
+// German is used for German system locales; every other language falls back
+// to English.
+const detectLanguage = () =>
+  findBestAvailableLanguage(['de', 'en'])?.languageTag ?? 'en';
+
 const languageDetector: LanguageDetectorModule = {
   type: 'languageDetector',
-  detect: () => findBestAvailableLanguage(['de', 'en'])?.languageTag,
+  detect: detectLanguage,
   init: () => {},
   cacheUserLanguage: () => {},
 };
@@ -45,5 +54,10 @@ i18n
   });
 
 dayjs.locale(i18next.language);
+
+addEventListener('change', () => {
+  const language = detectLanguage();
+  i18n.changeLanguage(language).then(() => dayjs.locale(language));
+});
 
 export default i18n;

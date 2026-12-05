@@ -1,6 +1,6 @@
 import {ThemeMode} from '@rneui/themed';
 import {consoleTransport} from 'react-native-logs';
-import {Point, Region} from 'react-native-maps';
+import type {Point, Region} from 'react-native-maps';
 
 import {DrawerScreenName} from './types/screens';
 import {GlobalState, Language, SortOptions, Theme} from './types/state';
@@ -33,6 +33,7 @@ interface Constants {
     mapDisplayable: {
       longName: string;
       address: string;
+      navigation: string;
       phone: string;
       mail: string;
       website: string;
@@ -185,6 +186,7 @@ const constants: Readonly<Constants> = Object.freeze({
     mapDisplayable: {
       longName: 'home',
       address: 'map-marker',
+      navigation: 'navigation-variant',
       phone: 'phone',
       mail: 'email-outline',
       website: 'web',

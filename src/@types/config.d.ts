@@ -6,7 +6,6 @@ declare module 'react-native-config' {
     DATABASE_TYPE: 'prod' | 'test';
     DATABASE_URL?: string;
     DATABASE_PATH?: string;
-    GOOGLE_MAPS_API_KEY: string;
 
     ANDROID_APPCHECK_DEBUG_TOKEN?: string;
     IOS_APPCHECK_DEBUG_TOKEN?: string;

@@ -54,7 +54,7 @@ Depending on the app you're looking to build, you'll additionally need the follo
 
 ### Android
 
-- Java 11 to compile the Android app. Tested with `zulu-11.60.19`, but any Java 11 should work
+- Java 17 to compile the Android app
 
 ### iOS
 
@@ -89,25 +89,22 @@ In a second shell, you can run the app in either the simulator or on a real devi
 
 ```shell
 yarn ios
-yarn android # Remember to add a Google Maps API key (see below)
+yarn android
 ```
 
 If you're running the app on a real device, it might need to be prepared. Please follow the instructions on
 the [React Native website](https://reactnative.dev/docs/running-on-device).
 
-The repository doesn't come with database credentials, but uses a JSON dump with some test entries, so you'll only see a
-handful of pins on the map. The final app will of course pull all data from the database.
+The Android app uses the bundled `resources/database.json`.
+
+The iOS app still uses the Firebase database configured in `.env` (or a JSON dump with test entries when
+`DATABASE_TYPE` is not `prod`).
 
 ## Environment variables
 
 Some settings can be made in the `.env` file in the root of the repository. You can leave all of them unchanged for
-testing, unless you're planning on running the app on Android. In that case you'll need to fill in an API key for Google
-Maps. You can obtain a key [here](https://developers.google.com/maps/documentation/android-sdk/get-api-key). Please make
-sure not to commit the key. A good way to do that is to make Git think you didn't change the file:
-
-```shell
-git update-index --skip-worktree .env
-```
+testing. The `DATABASE_*` variables are only used by the iOS app; the Android app does not contact Firebase and renders
+OpenStreetMap tiles instead of Google Maps.
 
 [issues]: https://github.com/muffix/couleurbummel/issues
 

@@ -1,33 +1,26 @@
 import {Button, Icon, makeStyles} from '@rneui/themed';
 import React from 'react';
-import {useTranslation} from 'react-i18next';
 import {Linking} from 'react-native';
-import Config from 'react-native-config';
 
 import constants from '../../constants';
+import log from '../../log';
 
-interface RequestChangeButtonProps {
-  name: string;
-}
+const ISSUES_URL = 'https://github.com/adrianer/couleurbummel/issues';
 
 /**
- * A button with an icon to request changes to a database entry
- *
- * @param name the name of the item for which a change is requested
+ * A button with an icon to report a change request for a database entry
  */
-export const RequestChangeButton = ({name}: RequestChangeButtonProps) => {
-  const {t} = useTranslation();
+export const RequestChangeButton = () => {
   const styles = useStyles();
-
-  const subject = t('CHANGE_REQUEST_SUBJECT', {name});
-  const url = `mailto:${Config.CONTACT_EMAIL}?subject=${subject}`;
 
   return (
     <Button
       buttonStyle={styles.button}
       icon={<Icon name={constants.icons.explore.requestChange} />}
       onPress={() => {
-        Linking.canOpenURL(url).then(can => can && Linking.openURL(url));
+        Linking.openURL(ISSUES_URL).catch(e =>
+          log.error('Error opening issues page', e),
+        );
       }}
     />
   );

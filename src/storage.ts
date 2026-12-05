@@ -91,7 +91,7 @@ export const persistGlobalState = async (state: GlobalState) => {
   await writeObjectToStorage(sortOptionsKey, state.corporationSorting);
 
   log.debug('Persisting settings:', state.settings);
-  await writeObjectToStorage(sortOptionsKey, state.settings);
+  await writeObjectToStorage(settingsKey, state.settings);
 
   log.debug('Persisting UI state:', state.uiState);
   await writeObjectToStorage(uiStateKey, state.uiState);

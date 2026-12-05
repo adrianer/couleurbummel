@@ -1,6 +1,6 @@
 import Geolocation from '@react-native-community/geolocation';
 import React, {PropsWithChildren, useState} from 'react';
-import {LatLng} from 'react-native-maps';
+import type {LatLng} from 'react-native-maps';
 
 import constants from '../../constants';
 import log from '../../log';
@@ -8,6 +8,8 @@ import log from '../../log';
 Geolocation.setRNConfiguration({
   skipPermissionRequests: false,
   authorizationLevel: 'whenInUse',
+  // Use Android's LocationManager instead of Google Play Services.
+  locationProvider: 'android',
 });
 
 /**

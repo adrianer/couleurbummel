@@ -38,7 +38,23 @@ export const StateContextProvider = ({children}: PropsWithChildren) => {
 
 const reducer = (state: GlobalState, action: Action) => {
   log.debug('Action:', action);
-  const newState = {...state};
+
+  const newState: GlobalState = {
+    ...state,
+    settings: {...state.settings},
+    corporationSorting: {...state.corporationSorting},
+    favourites: {
+      city: new Set(state.favourites.city),
+      corporation: new Set(state.favourites.corporation),
+    },
+    uiState: {...state.uiState},
+  };
+
+  const persist = (stateToPersist: GlobalState) => {
+    persistGlobalState(stateToPersist).then(() =>
+      log.debug('State persisted'),
+    );
+  };
 
   switch (action.kind) {
     case ActionKind.StateLoaded: {
@@ -48,7 +64,7 @@ const reducer = (state: GlobalState, action: Action) => {
       newState.corporationSorting[action.payload.screen] =
         action.payload.sortOption;
 
-      persistGlobalState(state).then(() => log.debug('State persisted'));
+      persist(newState);
 
       return newState;
     }
@@ -69,7 +85,7 @@ const reducer = (state: GlobalState, action: Action) => {
         }
       }
 
-      persistGlobalState(state).then(() => log.debug('State persisted'));
+      persist(newState);
 
       return newState;
     }
@@ -77,12 +93,9 @@ const reducer = (state: GlobalState, action: Action) => {
       newState.uiState.screenName = action.payload.screenName;
       return newState;
     }
-    case ActionKind.LanguageSelected: {
-      newState.settings.language = action.payload.language;
-      return newState;
-    }
     case ActionKind.ThemeSelected: {
       newState.settings.theme = action.payload.theme;
+      persist(newState);
       return newState;
     }
   }

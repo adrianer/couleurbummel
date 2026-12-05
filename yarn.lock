@@ -3228,6 +3228,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@mapbox/jsonlint-lines-primitives@npm:^2.0.3":
+  version: 2.0.3
+  resolution: "@mapbox/jsonlint-lines-primitives@npm:2.0.3"
+  checksum: 4a8b40b15581607af1b1ad09841edcbc67f8be22ad28b1902c9071431e2d080e50fc5a12791f7a85e11b07613ccc04f215ebae1eef662231d307a11656ca0e66
+  languageName: node
+  linkType: hard
+
 "@mapbox/sphericalmercator@npm:~1.1.0":
   version: 1.1.0
   resolution: "@mapbox/sphericalmercator@npm:1.1.0"
@@ -3237,6 +3244,57 @@ __metadata:
     to900913: bin/to900913.js
     xyz: bin/xyz.js
   checksum: d1bd2cdff0d70a6b093f100078575d8abbfb99bc3471482ba9071739a9143dc860a642040f440c5f715eaaa6ab34589e67f4cc5d3e57da86ca505ee9648572e7
+  languageName: node
+  linkType: hard
+
+"@mapbox/unitbezier@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "@mapbox/unitbezier@npm:1.0.0"
+  checksum: 41371f6edf0c643da0867453c18e1f7070d4c342339817495075bbb841d5283589a1b5492da6f2eb617803e0d6efc2e5354080b302b0eb84b13b3dcd64991230
+  languageName: node
+  linkType: hard
+
+"@maplibre/maplibre-gl-style-spec@npm:26.4.4":
+  version: 26.4.4
+  resolution: "@maplibre/maplibre-gl-style-spec@npm:26.4.4"
+  dependencies:
+    "@mapbox/jsonlint-lines-primitives": ^2.0.3
+    "@mapbox/unitbezier": ^1.0.0
+    json-stringify-pretty-compact: ^4.0.0
+    minimist: ^1.2.8
+    quickselect: ^3.0.0
+    tinyqueue: ^3.0.0
+  bin:
+    gl-style-format: dist/gl-style-format.mjs
+    gl-style-migrate: dist/gl-style-migrate.mjs
+    gl-style-validate: dist/gl-style-validate.mjs
+  checksum: c37415cfabae976cf24d3aa80a03b58be41f95c73a867a45b5361a1f7fe28e4552c4df418a2333fd857d9aa455f11c1e7674cd5ac76ff1ebd43b5914c4ba1150
+  languageName: node
+  linkType: hard
+
+"@maplibre/maplibre-react-native@npm:^11.5.2":
+  version: 11.5.2
+  resolution: "@maplibre/maplibre-react-native@npm:11.5.2"
+  dependencies:
+    "@maplibre/maplibre-gl-style-spec": 26.4.4
+    "@turf/distance": ^7.4.0
+    "@turf/helpers": ^7.4.0
+    "@turf/length": ^7.4.0
+    "@turf/nearest-point-on-line": ^7.4.0
+  peerDependencies:
+    "@types/geojson": ^7946.0.0
+    "@types/react": ">=19.1.0"
+    expo: ">=54.0.0"
+    react: ">=19.1.0"
+    react-native: ">=0.80.0"
+  peerDependenciesMeta:
+    "@types/geojson":
+      optional: true
+    "@types/react":
+      optional: true
+    expo:
+      optional: true
+  checksum: 4ae69089cee514558cd11b5d99fd2d493e8a8b09d59c0cb8f5085f0a686caa39eed5ae251b426137b1106b2302375c49ecbb763153ea7a430d4114ae06aa8c51
   languageName: node
   linkType: hard
 
@@ -4135,6 +4193,77 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@turf/distance@npm:7.5.1, @turf/distance@npm:^7.4.0":
+  version: 7.5.1
+  resolution: "@turf/distance@npm:7.5.1"
+  dependencies:
+    "@turf/helpers": 7.5.1
+    "@turf/invariant": 7.5.1
+    "@types/geojson": ^7946.0.10
+    tslib: ^2.8.1
+  checksum: 91f4c14f2272b9517ee231f25f83a47f573a63fe87528f98e1c5981020edad4c4237ec3b5ab0b2d9fa2957bc1c92e149762ae153485288e2073558a6fcca4a4e
+  languageName: node
+  linkType: hard
+
+"@turf/helpers@npm:7.5.1, @turf/helpers@npm:^7.4.0":
+  version: 7.5.1
+  resolution: "@turf/helpers@npm:7.5.1"
+  dependencies:
+    "@types/geojson": ^7946.0.10
+    tslib: ^2.8.1
+  checksum: 17483a0c6b687f7b3207b43efcbe2bdb068a73958d0a8fc94a81a30aa1a7eb7da4a8b337cc23e5a6cccddb7031f6786e08c43a0b7d03fdcd2847a91357191a16
+  languageName: node
+  linkType: hard
+
+"@turf/invariant@npm:7.5.1":
+  version: 7.5.1
+  resolution: "@turf/invariant@npm:7.5.1"
+  dependencies:
+    "@turf/helpers": 7.5.1
+    "@types/geojson": ^7946.0.10
+    tslib: ^2.8.1
+  checksum: d80e82fb1013fb3cb60ad5184ca79371a0a6fee5bbfca84a2fac10647a82c46c4ef367be101e1b822f46c13e5fe0786b9829d5571c3db4b1dd88fe4f597613b1
+  languageName: node
+  linkType: hard
+
+"@turf/length@npm:^7.4.0":
+  version: 7.5.1
+  resolution: "@turf/length@npm:7.5.1"
+  dependencies:
+    "@turf/distance": 7.5.1
+    "@turf/helpers": 7.5.1
+    "@turf/meta": 7.5.1
+    "@types/geojson": ^7946.0.10
+    tslib: ^2.8.1
+  checksum: 84b4285da2201015ff48b3d9013276e60f92211ca725a39f9f59fffd2913d1cf010707ce36a469d7f0f84aa635d39ac7abe5f1d5588c1511ed3184ce6bdbe51a
+  languageName: node
+  linkType: hard
+
+"@turf/meta@npm:7.5.1":
+  version: 7.5.1
+  resolution: "@turf/meta@npm:7.5.1"
+  dependencies:
+    "@turf/helpers": 7.5.1
+    "@types/geojson": ^7946.0.10
+    tslib: ^2.8.1
+  checksum: 4145457c6a9e29f2a75e300588c9a8a64ae6c7d6ec08fda62e51a5fcfe750df551fda838941bdf599f1ce2ccd3682e7eaee11450ec11d65aadba2ca481c6d225
+  languageName: node
+  linkType: hard
+
+"@turf/nearest-point-on-line@npm:^7.4.0":
+  version: 7.5.1
+  resolution: "@turf/nearest-point-on-line@npm:7.5.1"
+  dependencies:
+    "@turf/distance": 7.5.1
+    "@turf/helpers": 7.5.1
+    "@turf/invariant": 7.5.1
+    "@turf/meta": 7.5.1
+    "@types/geojson": ^7946.0.10
+    tslib: ^2.8.1
+  checksum: 76f11fa1989c8c77ce47eb67a3e7842840d6863a1867167af7deaa676f31a59040dbbb6e721a3942408c0882880aff57752e85bc4502a4fbf2a21a18cebeb465
+  languageName: node
+  linkType: hard
+
 "@types/babel__core@npm:^7.1.14":
   version: 7.1.20
   resolution: "@types/babel__core@npm:7.1.20"
@@ -4173,6 +4302,13 @@ __metadata:
   dependencies:
     "@babel/types": ^7.3.0
   checksum: 05972775e21cf07753b3bec725bf76f5a9804f99f660d323040746e3c8a4fe1b4ef6df17d7a80c4e2e335382cc72c62fc5a7079af836871ff9cbf0c21804e6d9
+  languageName: node
+  linkType: hard
+
+"@types/geojson@npm:^7946.0.10":
+  version: 7946.0.16
+  resolution: "@types/geojson@npm:7946.0.16"
+  checksum: d66e5e023f43b3e7121448117af1930af7d06410a32a585a8bc9c6bb5d97e0d656cd93d99e31fa432976c32e98d4b780f82bf1fd1acd20ccf952eb6b8e39edf2
   languageName: node
   linkType: hard
 
@@ -4716,6 +4852,7 @@ __metadata:
     "@babel/preset-env": ^7.25.3
     "@babel/runtime": ^7.25.0
     "@jest/globals": ^29.3.1
+    "@maplibre/maplibre-react-native": ^11.5.2
     "@react-native-async-storage/async-storage": ^2.0.0
     "@react-native-community/cli": 20.0.0
     "@react-native-community/cli-platform-android": 20.0.0
@@ -4759,7 +4896,6 @@ __metadata:
     react-native: 0.82.1
     react-native-bootsplash: ^4.6.0
     react-native-config: ^1.4.12
-    react-native-country-flag: 2.0.2
     react-native-element-dropdown: ^2.5.3
     react-native-gesture-handler: 2.28.0
     react-native-localize: ^2.2.4
@@ -9277,6 +9413,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"json-stringify-pretty-compact@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "json-stringify-pretty-compact@npm:4.0.0"
+  checksum: a10d5c423e467872994a49c5c1b56b073f277ce02d899cf567fc625f3783b89406bee6408bfb3b4bdeeff509b6a562f5259227e26754a6186f721809ca895f0c
+  languageName: node
+  linkType: hard
+
 "json5@npm:^2.2.1":
   version: 2.2.1
   resolution: "json5@npm:2.2.1"
@@ -9967,7 +10110,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimist@npm:^1.2.3":
+"minimist@npm:^1.2.3, minimist@npm:^1.2.8":
   version: 1.2.8
   resolution: "minimist@npm:1.2.8"
   checksum: 75a6d645fb122dad29c06a7597bddea977258957ed88d7a6df59b5cd3fe4a527e253e9bbf2e783e4b73657f9098b96a5fe96ab8a113655d4109108577ecf85b0
@@ -10816,6 +10959,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"quickselect@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "quickselect@npm:3.0.0"
+  checksum: 8f72bedb8bb14bce5c3767c55f567bc296fa3ca9d98ba385e3867e434463bc633feee1eddf3dfec17914b7e88feeb08c7b313cf47114a8ff11bf964f77f51cfc
+  languageName: node
+  linkType: hard
+
 "range-parser@npm:~1.2.1":
   version: 1.2.1
   resolution: "range-parser@npm:1.2.1"
@@ -10929,13 +11079,6 @@ __metadata:
     react-native-windows:
       optional: true
   checksum: 5d14d2e2c067fc6d401ee41b22a803b3bd3162a8a566997f941de0244a277687e96cf6ddccad7e4f03ba82811059786df2d821669f274aefb43b3e43bdffc7da
-  languageName: node
-  linkType: hard
-
-"react-native-country-flag@npm:2.0.2":
-  version: 2.0.2
-  resolution: "react-native-country-flag@npm:2.0.2"
-  checksum: 1724ee57058217bc7d20a9a1ec4ca61718171ac6f82629f78eec8cfcbbcb7e94dce66816f50c5bbb5f891a41d77dc47cae3ba99504414b75febd0a5d76963142
   languageName: node
   linkType: hard
 
@@ -12424,6 +12567,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"tinyqueue@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "tinyqueue@npm:3.0.0"
+  checksum: 49a5454935991685512e2e1848e423fce1953b95e0fe0456b9a50d07ff0bfbf4c2b1a1682191dc2d520b37c554ef518ad225133cea9434eb9cfebf811fc61e71
+  languageName: node
+  linkType: hard
+
 "tmpl@npm:1.0.5":
   version: 1.0.5
   resolution: "tmpl@npm:1.0.5"
@@ -12549,6 +12699,13 @@ __metadata:
   version: 2.7.0
   resolution: "tslib@npm:2.7.0"
   checksum: 1606d5c89f88d466889def78653f3aab0f88692e80bb2066d090ca6112ae250ec1cfa9dbfaab0d17b60da15a4186e8ec4d893801c67896b277c17374e36e1d28
+  languageName: node
+  linkType: hard
+
+"tslib@npm:^2.8.1":
+  version: 2.9.1
+  resolution: "tslib@npm:2.9.1"
+  checksum: 40f590cef617a6ad220ac521a0dd8b8c48faf1494468c195c792dc212b293260b7606ffd505aa52328a07954304e5c2631eb8f884034db2286a98efd1aa1686f
   languageName: node
   linkType: hard
 

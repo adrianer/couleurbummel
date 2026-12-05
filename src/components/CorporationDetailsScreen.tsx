@@ -14,8 +14,8 @@ export const CorporationDetailsScreen = memo(
     const corporation = route.params.corporation;
 
     const RequestChangeForCorporationButton = useCallback(
-      () => <RequestChangeButton name={corporation.shortName} />,
-      [corporation],
+      () => <RequestChangeButton />,
+      [],
     );
 
     useEffect(() => {

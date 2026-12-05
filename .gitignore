@@ -81,4 +81,9 @@ yarn-error.log
 .env.prod
 ios/tmp.xcconfig
 
+/couleurbummel.db
+/.databases/
+/dist/
+/scripts/
+
 *.log

@@ -179,6 +179,11 @@ exports[`Country list displays nothing if search term is empty 1`] = `
     </View>
   </View>
   <RCTScrollView
+    contentContainerStyle={
+      {
+        "paddingBottom": 0,
+      }
+    }
     data={
       [
         "Aachen",
@@ -510,6 +515,11 @@ exports[`Country list filters the list when searched 1`] = `
     </View>
   </View>
   <RCTScrollView
+    contentContainerStyle={
+      {
+        "paddingBottom": 0,
+      }
+    }
     data={
       [
         "Aachen",
@@ -755,6 +765,11 @@ exports[`Country list renders correctly with no optional fields set 1`] = `
     </View>
   </View>
   <RCTScrollView
+    contentContainerStyle={
+      {
+        "paddingBottom": 0,
+      }
+    }
     data={
       [
         "Aachen",

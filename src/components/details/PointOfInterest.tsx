@@ -5,6 +5,7 @@ import {ScrollView, StyleProp, View, ViewStyle} from 'react-native';
 
 import constants from '../../constants';
 import {Event, PointOfInterest} from '../../types/model';
+import {openNavigation} from '../../util';
 import {ColoursSet} from '../ColoursSet';
 import {ModelContext} from '../contexts/ModelContext';
 import {DetailRow} from './Details';
@@ -60,6 +61,7 @@ const PointOfInterestRows = ({poi}: {poi: PointOfInterest}) => {
   const associatedCorporation = model.corporation(
     poi.associatedCorporationIds?.[0],
   );
+  const address = model.address(poi.addressId);
 
   return (
     <>
@@ -71,7 +73,20 @@ const PointOfInterestRows = ({poi}: {poi: PointOfInterest}) => {
       <DetailRow
         key={`details_${poi.id}_address`}
         iconName={constants.icons.mapDisplayable.address}
-        text={model.address(poi.addressId)?.fullAddress || ''}
+        text={address?.fullAddress || ''}
+        trailingIconName={
+          address ? constants.icons.mapDisplayable.navigation : undefined
+        }
+        onTrailingPress={
+          address
+            ? () =>
+                openNavigation(
+                  address.latitude,
+                  address.longitude,
+                  address.fullAddress,
+                )
+            : undefined
+        }
       />
       {associatedCorporation && (
         <DetailRow

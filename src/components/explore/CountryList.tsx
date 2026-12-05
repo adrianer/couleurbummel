@@ -3,8 +3,8 @@ import {ListItem, makeStyles} from '@rneui/themed';
 import iso3166 from 'i18n-iso-countries';
 import i18next from 'i18next';
 import {memo, useContext, useMemo} from 'react';
-import {FlatList} from 'react-native';
-import CountryFlag from 'react-native-country-flag';
+import {FlatList, Text} from 'react-native';
+import {useSafeAreaInsets} from 'react-native-safe-area-context';
 
 import {City, Country} from '../../types/model';
 import {CountriesProps} from '../../types/screens';
@@ -17,6 +17,7 @@ export const CountryListScreen = ({}: CountriesProps) => <CountryList />;
  */
 export const CountryList = () => {
   const styles = useStyles();
+  const insets = useSafeAreaInsets();
   const model = useContext(ModelContext);
 
   const countries = useMemo(
@@ -35,6 +36,7 @@ export const CountryList = () => {
     <>
       <FlatList
         style={styles.container}
+        contentContainerStyle={{paddingBottom: insets.bottom}}
         testID={'Screen:ExploreCountries'}
         keyExtractor={(country: Country) => country.id}
         data={countries}
@@ -72,7 +74,7 @@ const CountryRow = memo(({country}: {country: Country}) => {
       style={({pressed}) =>
         pressed ? [styles.listItem, styles.listItemPressed] : styles.listItem
       }>
-      <CountryFlag style={styles.flag} isoCode={country.isoCode} size={25} />
+      <Text style={styles.flag}>{countryFlagEmoji(country.isoCode)}</Text>
       <ListItem.Content>
         <ListItem.Title style={styles.title}>
           {iso3166.getName(country.isoCode.toUpperCase(), i18next.language)}
@@ -83,12 +85,25 @@ const CountryRow = memo(({country}: {country: Country}) => {
   );
 });
 
+/**
+ * Converts an ISO 3166-1 alpha-2 country code to its emoji flag.
+ *
+ * Emoji flags are rendered by the system font, so no image has to be fetched
+ * from a remote flag service.
+ */
+const countryFlagEmoji = (isoCode: string) =>
+  isoCode
+    .toUpperCase()
+    .replace(/./g, char => String.fromCodePoint(127397 + char.charCodeAt(0)));
+
 const useStyles = makeStyles(theme => ({
   container: {
     flex: 1,
     backgroundColor: theme.colors.white,
   },
   flag: {
+    fontSize: 25,
+    lineHeight: 30,
     borderColor: theme.colors.greyOutline,
     borderWidth: 0.2,
     borderRadius: 2,

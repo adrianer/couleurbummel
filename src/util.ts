@@ -1,6 +1,8 @@
 import {getDistance} from 'geolib';
-import {LatLng} from 'react-native-maps';
+import {Linking, Platform} from 'react-native';
+import type {LatLng} from 'react-native-maps';
 
+import log from './log';
 import {Address} from './types/model';
 
 export const formatDistance = (a?: LatLng, b?: LatLng) => {
@@ -30,6 +32,32 @@ export const compareDistances = (
   }
 
   return getDistance(a, userLocation) - getDistance(b, userLocation);
+};
+
+/**
+ * Opens the device's default navigation/map application for a coordinate.
+ */
+export const openNavigation = async (
+  latitude: number,
+  longitude: number,
+  label?: string,
+) => {
+  const coordinate = `${latitude},${longitude}`;
+  const encodedLabel = encodeURIComponent(label || coordinate);
+
+  const nativeUrl =
+    Platform.OS === 'android'
+      ? `geo:${coordinate}?q=${coordinate}(${encodedLabel})`
+      : `maps:${coordinate}?q=${encodedLabel}`;
+
+  try {
+    await Linking.openURL(nativeUrl);
+  } catch (e) {
+    log.debug('Could not open native navigation app, opening web fallback', e);
+    await Linking.openURL(
+      `https://www.google.com/maps/dir/?api=1&destination=${coordinate}`,
+    );
+  }
 };
 
 export const arraysEqual = (a: any[], b: any[], anyOrder = false) => {

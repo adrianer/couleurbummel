@@ -392,6 +392,13 @@ exports[`POI details view matches snapshot for fully populated POI 1`] = `
               Aachen Town Hall
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -595,6 +602,113 @@ exports[`POI details view matches snapshot for fully populated POI 1`] = `
 52062 Aachen
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
+          <View
+            accessibilityLabel="Navigate"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            hitSlop={12}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "paddingHorizontal": 8,
+                "paddingVertical": 8,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "overflow": "hidden",
+                }
+              }
+              testID="RNE__ICON__CONTAINER"
+            >
+              <View
+                accessibilityRole="button"
+                android_ripple={
+                  {
+                    "borderless": false,
+                    "color": "rgba(0, 0, 0, 0.3)",
+                    "radius": -5,
+                  }
+                }
+                disabled={false}
+                replaceTheme={[Function]}
+                testID="RNE__ICON__CONTAINER_ACTION"
+                updateTheme={[Function]}
+              >
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "justifyContent": "center",
+                    }
+                  }
+                  testID="RNE__ICON"
+                >
+                  <Text
+                    allowFontScaling={false}
+                    selectable={false}
+                    style={
+                      [
+                        {
+                          "color": "#008040",
+                          "fontSize": 24,
+                        },
+                        {
+                          "backgroundColor": "transparent",
+                        },
+                        {
+                          "fontFamily": "Material Design Icons",
+                          "fontStyle": "normal",
+                          "fontWeight": "normal",
+                        },
+                        {},
+                      ]
+                    }
+                    testID="RNE__ICON__Component"
+                  >
+                    󱣰
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
         </View>
       </View>
       <View
@@ -797,6 +911,13 @@ exports[`POI details view matches snapshot for fully populated POI 1`] = `
               KDStV Marchia
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -1028,6 +1149,13 @@ exports[`POI details view matches snapshot for fully populated POI 1`] = `
               +49 241 123456
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -1259,6 +1387,13 @@ exports[`POI details view matches snapshot for fully populated POI 1`] = `
               rathaus@aachen.de
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -1490,6 +1625,13 @@ exports[`POI details view matches snapshot for fully populated POI 1`] = `
               www.aachen.de
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -1692,6 +1834,13 @@ exports[`POI details view matches snapshot for fully populated POI 1`] = `
               Test remark
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
     </View>

@@ -3,7 +3,8 @@ import {ListItem, makeStyles} from '@rneui/themed';
 import React, {useContext, useEffect, useState} from 'react';
 import {useTranslation} from 'react-i18next';
 import {FlatList} from 'react-native';
-import {LatLng} from 'react-native-maps';
+import type {LatLng} from 'react-native-maps';
+import {useSafeAreaInsets} from 'react-native-safe-area-context';
 
 import constants from '../../constants';
 import log from '../../log';
@@ -66,6 +67,7 @@ const renderCorporation =
  */
 export const CorporationList = (props: CorporationListProps) => {
   const styles = useStyles();
+  const insets = useSafeAreaInsets();
   const {globalState} = useContext(StateContext);
   const userLocation = useContext(UserLocationContext);
 
@@ -96,6 +98,7 @@ export const CorporationList = (props: CorporationListProps) => {
     return (
       <FlatList
         style={styles.container}
+        contentContainerStyle={{paddingBottom: insets.bottom}}
         ListHeaderComponent={props.headerComponent}
         testID={props.testID}
         data={addressesAndCorporations}

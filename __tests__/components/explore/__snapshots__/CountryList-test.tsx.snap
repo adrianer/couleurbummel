@@ -2,6 +2,11 @@
 
 exports[`Country list renders correctly 1`] = `
 <RCTScrollView
+  contentContainerStyle={
+    {
+      "paddingBottom": 0,
+    }
+  }
   data={
     [
       {
@@ -106,26 +111,19 @@ exports[`Country list renders correctly 1`] = `
           }
           testID="RNE__LISTITEM__padView"
         >
-          <Image
-            source={
+          <Text
+            style={
               {
-                "uri": "https://flagcdn.com/w80/at.png",
+                "borderColor": "#bbb",
+                "borderRadius": 2,
+                "borderWidth": 0.2,
+                "fontSize": 25,
+                "lineHeight": 30,
               }
             }
-            style={
-              [
-                {
-                  "height": 25,
-                  "width": 40,
-                },
-                {
-                  "borderColor": "#bbb",
-                  "borderRadius": 2,
-                  "borderWidth": 0.2,
-                },
-              ]
-            }
-          />
+          >
+            🇦🇹
+          </Text>
           <View
             style={
               {
@@ -371,26 +369,19 @@ exports[`Country list renders correctly 1`] = `
           }
           testID="RNE__LISTITEM__padView"
         >
-          <Image
-            source={
+          <Text
+            style={
               {
-                "uri": "https://flagcdn.com/w80/de.png",
+                "borderColor": "#bbb",
+                "borderRadius": 2,
+                "borderWidth": 0.2,
+                "fontSize": 25,
+                "lineHeight": 30,
               }
             }
-            style={
-              [
-                {
-                  "height": 25,
-                  "width": 40,
-                },
-                {
-                  "borderColor": "#bbb",
-                  "borderRadius": 2,
-                  "borderWidth": 0.2,
-                },
-              ]
-            }
-          />
+          >
+            🇩🇪
+          </Text>
           <View
             style={
               {

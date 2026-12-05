@@ -9,5 +9,4 @@
 
 # Add any project specific keep options here:
 -keep class de.marchia.couleurbummel.BuildConfig { *; }
--keep class io.invertase.firebase.** { *; }
--dontwarn io.invertase.firebase.**
+

@@ -1,7 +1,6 @@
 apply plugin: "com.android.application"
 apply plugin: "org.jetbrains.kotlin.android"
 apply plugin: "com.facebook.react"
-apply plugin: 'com.google.gms.google-services'
 
 project.ext.envConfigFiles = [
         debug  : ".env",
@@ -30,7 +29,10 @@ react {
     //   The list of variants to that are debuggable. For those we're going to
     //   skip the bundling of the JS bundle and the assets. By default is just 'debug'.
     //   If you add flavors like lite, prod, etc. you'll have to list your debuggableVariants.
-    // debuggableVariants = ["liteDebug", "prodDebug"]
+    //
+    //   Bundle the JS into debug APKs as well, so an installed debug build can
+    //   start without Metro (it falls back to the packaged asset bundle).
+    debuggableVariants = []
     /* Bundling */
     //   A list containing the node command and its flags. Default is just 'node'.
     // nodeExecutableAndArgs = ["node"]
@@ -114,7 +116,6 @@ android {
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode project.env.get("APP_VERSION_CODE").toInteger()
         versionName project.env.get("APP_VERSION")
-        manifestPlaceholders = [mapsApiKey: project.env.get("GOOGLE_MAPS_API_KEY")]
     }
 
     splits {
@@ -146,9 +147,11 @@ android {
             signingConfig signingConfigs.debug
         }
         release {
-            // Caution! In production, you need to generate your own keystore file.
-            // see https://reactnative.dev/docs/signed-apk-android.
-            signingConfig signingConfigs.release
+            // Sign only when a keystore is supplied via -PUPLOAD_KEYSTORE.
+            // Otherwise this produces an unsigned release APK.
+            if (project.hasProperty('UPLOAD_KEYSTORE')) {
+                signingConfig signingConfigs.release
+            }
             minifyEnabled enableProguardInReleaseBuilds
             proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
 
@@ -179,12 +182,6 @@ dependencies {
     implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.0.0")
 
     implementation "androidx.core:core-splashscreen:1.0.0"
-
-    // Import the BoM for the Firebase platform
-    implementation platform('com.google.firebase:firebase-bom:31.1.1')
-
-    // Add the dependency for the App Check library
-    implementation 'com.google.firebase:firebase-appcheck-playintegrity'
     implementation 'androidx.core:core-ktx:1.13.1'
 
     if (hermesEnabled.toBoolean()) {
@@ -195,3 +192,11 @@ dependencies {
 }
 
 apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
+
+// The React Native bundle task only tracks JS/TS sources. Make changes to the
+// bundled database JSON invalidate the JS bundle as well.
+tasks.configureEach { task ->
+    if (task.name.startsWith("createBundle") && task.name.endsWith("JsAndAssets")) {
+        task.inputs.file(rootProject.file("../resources/database.json"))
+    }
+}

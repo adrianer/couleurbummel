@@ -179,6 +179,11 @@ exports[`City list renders correctly 1`] = `
     </View>
   </View>
   <RCTScrollView
+    contentContainerStyle={
+      {
+        "paddingBottom": 0,
+      }
+    }
     data={
       [
         {

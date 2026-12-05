@@ -48,7 +48,6 @@ export enum ActionKind {
   SetSortOption,
   ToggleFavourite,
   DrawerItemSelected,
-  LanguageSelected,
   ThemeSelected,
 }
 
@@ -82,13 +81,6 @@ export type SetActiveDrawerItem = {
   };
 };
 
-export type SetLanguage = {
-  kind: ActionKind.LanguageSelected;
-  payload: {
-    language: Language;
-  };
-};
-
 type SetTheme = {
   kind: ActionKind.ThemeSelected;
   payload: {
@@ -101,5 +93,4 @@ export type Action =
   | SetSortOptionAction
   | ToggleFavouriteAction
   | SetActiveDrawerItem
-  | SetLanguage
   | SetTheme;

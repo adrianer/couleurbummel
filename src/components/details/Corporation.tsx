@@ -9,6 +9,7 @@ import constants from '../../constants';
 import log from '../../log';
 import {TranslationKey} from '../../types/i18n';
 import {Corporation, Event} from '../../types/model';
+import {openNavigation} from '../../util';
 import {ColoursSet} from '../ColoursSet';
 import {setActiveDrawerAction} from '../contexts/actions';
 import {StateContext} from '../contexts/GlobalStateContext';
@@ -111,6 +112,7 @@ const CorporationRows = ({
   const navigation = useNavigation();
 
   const foundationDate = c.foundationDate ? dayjs(c.foundationDate) : undefined;
+  const address = model.address(c.addressId);
 
   return (
     <>
@@ -122,7 +124,7 @@ const CorporationRows = ({
       <DetailRow
         key={`details_${c.id}_address`}
         iconName={constants.icons.mapDisplayable.address}
-        text={model.address(c.addressId)?.fullAddress || ''}
+        text={address?.fullAddress || ''}
         onPress={
           disableAddressButton
             ? undefined
@@ -136,6 +138,19 @@ const CorporationRows = ({
                 );
                 navigation.dispatch(DrawerActions.closeDrawer);
               }
+        }
+        trailingIconName={
+          address ? constants.icons.mapDisplayable.navigation : undefined
+        }
+        onTrailingPress={
+          address
+            ? () =>
+                openNavigation(
+                  address.latitude,
+                  address.longitude,
+                  address.fullAddress,
+                )
+            : undefined
         }
       />
       {c.organisationIds?.map((orgId, idx) => {

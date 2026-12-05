@@ -316,6 +316,13 @@ exports[`Corporation details view matches snapshot for a corporation with minima
               Minimal details
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -549,6 +556,113 @@ A-1010
 Wien
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
+          <View
+            accessibilityLabel="Navigate"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            hitSlop={12}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "paddingHorizontal": 8,
+                "paddingVertical": 8,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "overflow": "hidden",
+                }
+              }
+              testID="RNE__ICON__CONTAINER"
+            >
+              <View
+                accessibilityRole="button"
+                android_ripple={
+                  {
+                    "borderless": false,
+                    "color": "rgba(0, 0, 0, 0.3)",
+                    "radius": -5,
+                  }
+                }
+                disabled={false}
+                replaceTheme={[Function]}
+                testID="RNE__ICON__CONTAINER_ACTION"
+                updateTheme={[Function]}
+              >
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "justifyContent": "center",
+                    }
+                  }
+                  testID="RNE__ICON"
+                >
+                  <Text
+                    allowFontScaling={false}
+                    selectable={false}
+                    style={
+                      [
+                        {
+                          "color": "#008040",
+                          "fontSize": 24,
+                        },
+                        {
+                          "backgroundColor": "transparent",
+                        },
+                        {
+                          "fontFamily": "Material Design Icons",
+                          "fontStyle": "normal",
+                          "fontWeight": "normal",
+                        },
+                        {},
+                      ]
+                    }
+                    testID="RNE__ICON__Component"
+                  >
+                    󱣰
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
         </View>
       </View>
       <View
@@ -780,6 +894,13 @@ Wien
               *** TEST PHONE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -1011,6 +1132,13 @@ Wien
               *** TEST MAIL ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -1242,6 +1370,13 @@ Wien
               *** TEST WEBSITE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -1444,6 +1579,13 @@ Wien
               not fencing
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -1646,6 +1788,13 @@ Wien
               wearing colours
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -1848,6 +1997,13 @@ Wien
               *** TEST REMARK ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
     </View>
@@ -2091,6 +2247,13 @@ exports[`Corporation details view matches snapshot for a corporation without col
               No colours
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -2324,6 +2487,113 @@ D-72070
 Tübingen
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
+          <View
+            accessibilityLabel="Navigate"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            hitSlop={12}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "paddingHorizontal": 8,
+                "paddingVertical": 8,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "overflow": "hidden",
+                }
+              }
+              testID="RNE__ICON__CONTAINER"
+            >
+              <View
+                accessibilityRole="button"
+                android_ripple={
+                  {
+                    "borderless": false,
+                    "color": "rgba(0, 0, 0, 0.3)",
+                    "radius": -5,
+                  }
+                }
+                disabled={false}
+                replaceTheme={[Function]}
+                testID="RNE__ICON__CONTAINER_ACTION"
+                updateTheme={[Function]}
+              >
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "justifyContent": "center",
+                    }
+                  }
+                  testID="RNE__ICON"
+                >
+                  <Text
+                    allowFontScaling={false}
+                    selectable={false}
+                    style={
+                      [
+                        {
+                          "color": "#008040",
+                          "fontSize": 24,
+                        },
+                        {
+                          "backgroundColor": "transparent",
+                        },
+                        {
+                          "fontFamily": "Material Design Icons",
+                          "fontStyle": "normal",
+                          "fontWeight": "normal",
+                        },
+                        {},
+                      ]
+                    }
+                    testID="RNE__ICON__Component"
+                  >
+                    󱣰
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
         </View>
       </View>
       <View
@@ -2555,6 +2825,13 @@ Tübingen
               *** TEST PHONE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -2786,6 +3063,13 @@ Tübingen
               *** TEST MAIL ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -3017,6 +3301,13 @@ Tübingen
               *** TEST WEBSITE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -3219,6 +3510,13 @@ Tübingen
               not fencing
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -3421,6 +3719,13 @@ Tübingen
               no colours
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -3623,6 +3928,13 @@ Tübingen
               1871
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -3825,6 +4137,13 @@ Tübingen
               *** TEST REMARK ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
     </View>
@@ -4227,6 +4546,13 @@ exports[`Corporation details view matches snapshot for fully populated corporati
               *** TEST LONGNAME ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -4460,6 +4786,113 @@ D-52072
 Aachen
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
+          <View
+            accessibilityLabel="Navigate"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            hitSlop={12}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "paddingHorizontal": 8,
+                "paddingVertical": 8,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "overflow": "hidden",
+                }
+              }
+              testID="RNE__ICON__CONTAINER"
+            >
+              <View
+                accessibilityRole="button"
+                android_ripple={
+                  {
+                    "borderless": false,
+                    "color": "rgba(0, 0, 0, 0.3)",
+                    "radius": -5,
+                  }
+                }
+                disabled={false}
+                replaceTheme={[Function]}
+                testID="RNE__ICON__CONTAINER_ACTION"
+                updateTheme={[Function]}
+              >
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "justifyContent": "center",
+                    }
+                  }
+                  testID="RNE__ICON"
+                >
+                  <Text
+                    allowFontScaling={false}
+                    selectable={false}
+                    style={
+                      [
+                        {
+                          "color": "#008040",
+                          "fontSize": 24,
+                        },
+                        {
+                          "backgroundColor": "transparent",
+                        },
+                        {
+                          "fontFamily": "Material Design Icons",
+                          "fontStyle": "normal",
+                          "fontWeight": "normal",
+                        },
+                        {},
+                      ]
+                    }
+                    testID="RNE__ICON__Component"
+                  >
+                    󱣰
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
         </View>
       </View>
       <View
@@ -4662,6 +5095,13 @@ Aachen
               Cartellverband der Katholischen Deutschen Studentenverbindungen
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -4893,6 +5333,13 @@ Aachen
               *** TEST PHONE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -5124,6 +5571,13 @@ Aachen
               *** TEST MAIL ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -5355,6 +5809,13 @@ Aachen
               *** TEST WEBSITE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -5557,6 +6018,13 @@ Aachen
               not fencing
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -5759,6 +6227,13 @@ Aachen
               wearing colours
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -5961,6 +6436,13 @@ Aachen
               1910
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -6163,6 +6645,13 @@ Aachen
               Donnerstag
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -6365,6 +6854,13 @@ Aachen
               *** TEST REMARK ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
     </View>
@@ -6685,6 +7181,13 @@ exports[`Corporation details view renders two corporations 1`] = `
               *** TEST LONGNAME ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -6918,6 +7421,113 @@ D-52072
 Aachen
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
+          <View
+            accessibilityLabel="Navigate"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            hitSlop={12}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "paddingHorizontal": 8,
+                "paddingVertical": 8,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "overflow": "hidden",
+                }
+              }
+              testID="RNE__ICON__CONTAINER"
+            >
+              <View
+                accessibilityRole="button"
+                android_ripple={
+                  {
+                    "borderless": false,
+                    "color": "rgba(0, 0, 0, 0.3)",
+                    "radius": -5,
+                  }
+                }
+                disabled={false}
+                replaceTheme={[Function]}
+                testID="RNE__ICON__CONTAINER_ACTION"
+                updateTheme={[Function]}
+              >
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "justifyContent": "center",
+                    }
+                  }
+                  testID="RNE__ICON"
+                >
+                  <Text
+                    allowFontScaling={false}
+                    selectable={false}
+                    style={
+                      [
+                        {
+                          "color": "#008040",
+                          "fontSize": 24,
+                        },
+                        {
+                          "backgroundColor": "transparent",
+                        },
+                        {
+                          "fontFamily": "Material Design Icons",
+                          "fontStyle": "normal",
+                          "fontWeight": "normal",
+                        },
+                        {},
+                      ]
+                    }
+                    testID="RNE__ICON__Component"
+                  >
+                    󱣰
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
         </View>
       </View>
       <View
@@ -7149,6 +7759,13 @@ Aachen
               *** TEST PHONE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -7380,6 +7997,13 @@ Aachen
               *** TEST MAIL ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -7611,6 +8235,13 @@ Aachen
               *** TEST WEBSITE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -7813,6 +8444,13 @@ Aachen
               not fencing
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -8015,6 +8653,13 @@ Aachen
               not wearing
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -8217,6 +8862,13 @@ Aachen
               2000
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -8419,6 +9071,13 @@ Aachen
               *** TEST REMARK ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -8818,6 +9477,13 @@ Aachen
               *** TEST LONGNAME ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -9051,6 +9717,113 @@ D-52072
 Aachen
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
+          <View
+            accessibilityLabel="Navigate"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            hitSlop={12}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "paddingHorizontal": 8,
+                "paddingVertical": 8,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "overflow": "hidden",
+                }
+              }
+              testID="RNE__ICON__CONTAINER"
+            >
+              <View
+                accessibilityRole="button"
+                android_ripple={
+                  {
+                    "borderless": false,
+                    "color": "rgba(0, 0, 0, 0.3)",
+                    "radius": -5,
+                  }
+                }
+                disabled={false}
+                replaceTheme={[Function]}
+                testID="RNE__ICON__CONTAINER_ACTION"
+                updateTheme={[Function]}
+              >
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "justifyContent": "center",
+                    }
+                  }
+                  testID="RNE__ICON"
+                >
+                  <Text
+                    allowFontScaling={false}
+                    selectable={false}
+                    style={
+                      [
+                        {
+                          "color": "#008040",
+                          "fontSize": 24,
+                        },
+                        {
+                          "backgroundColor": "transparent",
+                        },
+                        {
+                          "fontFamily": "Material Design Icons",
+                          "fontStyle": "normal",
+                          "fontWeight": "normal",
+                        },
+                        {},
+                      ]
+                    }
+                    testID="RNE__ICON__Component"
+                  >
+                    󱣰
+                  </Text>
+                </View>
+              </View>
+            </View>
+          </View>
         </View>
       </View>
       <View
@@ -9253,6 +10026,13 @@ Aachen
               Kartellverband katholischer deutscher Studentenvereine
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -9484,6 +10264,13 @@ Aachen
               *** TEST PHONE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -9715,6 +10502,13 @@ Aachen
               *** TEST MAIL ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -9946,6 +10740,13 @@ Aachen
               *** TEST WEBSITE ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -10148,6 +10949,13 @@ Aachen
               not fencing
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -10350,6 +11158,13 @@ Aachen
               not wearing
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -10552,6 +11367,13 @@ Aachen
               1905
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -10754,6 +11576,13 @@ Aachen
               Montag
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
       <View
@@ -10956,6 +11785,13 @@ Aachen
               *** TEST REMARK ***
             </Text>
           </View>
+          <View
+            style={
+              {
+                "paddingLeft": 16,
+              }
+            }
+          />
         </View>
       </View>
     </View>

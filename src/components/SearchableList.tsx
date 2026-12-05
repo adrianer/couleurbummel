@@ -2,6 +2,7 @@ import {makeStyles, SearchBar, useTheme} from '@rneui/themed';
 import React, {useMemo, useState} from 'react';
 import {useTranslation} from 'react-i18next';
 import {FlatList, Platform, View} from 'react-native';
+import {useSafeAreaInsets} from 'react-native-safe-area-context';
 
 import constants from '../constants';
 import log from '../log';
@@ -41,6 +42,7 @@ export const SearchableList = <T extends unknown>({
   const {t} = useTranslation();
   const {theme} = useTheme();
   const styles = useStyles();
+  const insets = useSafeAreaInsets();
 
   const [searchTerm, setSearchTerm] = useState('');
   const [delayTimerId, setDelayTimerId] = useState<number>();
@@ -115,6 +117,7 @@ export const SearchableList = <T extends unknown>({
       />
       <FlatList
         ListHeaderComponent={headerComponent}
+        contentContainerStyle={{paddingBottom: insets.bottom}}
         keyExtractor={keyExtractor}
         data={filteredItems}
         renderItem={({item}) => renderItem(item)}
